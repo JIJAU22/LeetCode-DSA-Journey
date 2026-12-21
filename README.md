@@ -16,6 +16,7 @@
 ## Array
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/2104-sum-of-subarray-ranges) |
 ## Stack
 |  |
@@ -25,4 +26,12 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/2104-sum-of-subarray-ranges) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## String
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
