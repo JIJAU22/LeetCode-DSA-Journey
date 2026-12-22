@@ -16,6 +16,7 @@
 ## Array
 |  |
 | ------- |
+| [0162-find-peak-element](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0162-find-peak-element) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/2104-sum-of-subarray-ranges) |
 ## Stack
@@ -51,4 +52,8 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Binary Search
+|  |
+| ------- |
+| [0162-find-peak-element](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0162-find-peak-element) |
 <!---LeetCode Topics End-->
