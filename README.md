@@ -30,10 +30,12 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0165-compare-version-numbers](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0165-compare-version-numbers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String
 |  |
 | ------- |
+| [0165-compare-version-numbers](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0165-compare-version-numbers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Hash Table
