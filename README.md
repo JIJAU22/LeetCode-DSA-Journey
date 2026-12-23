@@ -37,10 +37,12 @@
 | ------- |
 | [0165-compare-version-numbers](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0165-compare-version-numbers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2262-total-appeal-of-a-string](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Hash Table
 |  |
 | ------- |
+| [2262-total-appeal-of-a-string](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
@@ -58,4 +60,8 @@
 |  |
 | ------- |
 | [0162-find-peak-element](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0162-find-peak-element) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2262-total-appeal-of-a-string](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/2262-total-appeal-of-a-string) |
 <!---LeetCode Topics End-->
