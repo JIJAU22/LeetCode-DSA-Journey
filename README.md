@@ -16,6 +16,7 @@
 ## Array
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0073-set-matrix-zeroes) |
 | [0162-find-peak-element](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0162-find-peak-element) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/2104-sum-of-subarray-ranges) |
@@ -42,6 +43,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0073-set-matrix-zeroes](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0073-set-matrix-zeroes) |
 | [2262-total-appeal-of-a-string](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
@@ -64,4 +66,8 @@
 |  |
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/2262-total-appeal-of-a-string) |
+## Matrix
+|  |
+| ------- |
+| [0073-set-matrix-zeroes](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
