@@ -9,6 +9,7 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0258-add-digits) |
+| [3842-toggle-light-bulbs](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/3842-toggle-light-bulbs) |
 ## Number Theory
 |  |
 | ------- |
@@ -20,6 +21,7 @@
 | [0162-find-peak-element](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0162-find-peak-element) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/2104-sum-of-subarray-ranges) |
+| [3842-toggle-light-bulbs](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/3842-toggle-light-bulbs) |
 ## Stack
 |  |
 | ------- |
@@ -46,6 +48,7 @@
 | [0073-set-matrix-zeroes](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0073-set-matrix-zeroes) |
 | [2262-total-appeal-of-a-string](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/2262-total-appeal-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -54,6 +57,7 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3842-toggle-light-bulbs](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
