@@ -17,6 +17,7 @@
 ## Array
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0016-3sum-closest) |
 | [0073-set-matrix-zeroes](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0073-set-matrix-zeroes) |
 | [0162-find-peak-element](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0162-find-peak-element) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -34,6 +35,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0016-3sum-closest) |
 | [0165-compare-version-numbers](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0165-compare-version-numbers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String
@@ -57,6 +59,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0016-3sum-closest) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/3842-toggle-light-bulbs) |
 ## Counting
