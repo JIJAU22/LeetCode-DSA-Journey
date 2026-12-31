@@ -82,4 +82,8 @@
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
