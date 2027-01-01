@@ -86,4 +86,20 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/1791-find-center-of-star-graph) |
+## Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0098-validate-binary-search-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0098-validate-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0098-validate-binary-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/JIJAU22/LeetCode-DSA-Journey/tree/master/0098-validate-binary-search-tree) |
 <!---LeetCode Topics End-->
